@@ -1,0 +1,29 @@
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore virtual environment folders
+venv/
+env/
+.venv/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore VS Code / IDE settings
+.vscode/
+.idea/
+
+# Ignore large dataset files (if you don’t want to upload them)
+*.csv
+*.xlsx
+*.json
+*.zip
+*.tar
+*.gz
